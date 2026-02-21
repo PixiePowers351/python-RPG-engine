@@ -1,0 +1,15 @@
+{
+    "dialogue": "It's a pretty new TV... Actually, this is the only new thing here...\nIt's still somehow covered in a layer of dust... It is currently off.",
+    "interactions": [
+        "turn on"
+    ],
+    "interactionsInteractStatus": [
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "Oooh! You wanna watch something?\nBut we do need to find the TV remote first.",
+            "event": ""
+        }
+    ]
+}

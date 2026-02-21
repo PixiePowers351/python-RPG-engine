@@ -1,0 +1,33 @@
+{
+    "info": "The man is now glaring at you...\nWhy did you even do that??",
+    "items": [
+        "sofa",
+        "clock",
+        "tv",
+        "shelf",
+        "table"
+    ],
+    "interactInteractStatus": [
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "people": [
+        "Robert Miller"
+    ],
+    "talkInteractStatus": [
+        0
+    ],
+    "roomLink": [
+        "Kitchen",
+        "Bedroom",
+        "leave"
+    ],
+    "moveInteractStatus": [
+        0,
+        0,
+        0
+    ]
+}

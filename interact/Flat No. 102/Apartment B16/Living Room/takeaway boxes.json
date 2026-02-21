@@ -1,0 +1,15 @@
+{
+    "dialogue": "Looks like shrimp instant noodles from a nearby Chinese restaurant. Smells nice.\nUnfortunately, it's empty.",
+    "interactions": [
+        "KEEP"
+    ],
+    "interactionsInteractStatus": [
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "You decide to keep the takeaway box somewhere else.",
+            "event": ""
+        }
+    ]
+}

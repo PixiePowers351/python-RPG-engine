@@ -1,0 +1,17 @@
+{
+    "dialogue": "Changes how the selected option looks like.",
+    "interactions": [
+        "bold text",
+        "white background"
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "",
+            "event": "settings/bold.py"
+        },
+        {
+            "dialogue": "",
+            "event": "settings/white.py"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "???",
+    "location": [
+        "Flat No. 102",
+        "Apartment B16",
+        "Living Room"
+    ],
+    "viewMode": "bold text",
+    "inventory": [],
+    "emptyinventory": "Your backpack is empty.",
+    "settings": [
+        "viewMode",
+        "devOps"
+    ],
+    "backupCode": ""
+}

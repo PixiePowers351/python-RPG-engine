@@ -1,0 +1,57 @@
+{
+    "dialogue": "A basic cheap TV remote. The batteries seem to be intact.",
+    "interactions": [
+        "power on/off",
+        "remove batteries",
+        "channel+",
+        "channel-",
+        "volume+",
+        "volume-",
+        "throw",
+        "KEEP"
+    ],
+    "interactionsInteractStatus": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "A blaring sound comes from the TV. An action movie seems to be playing.\n???: Hey! What - WHO are you????????????\nYou woke up the man. He looks angry and slightly confused.",
+            "event": "livingRoom/awake.py"
+        },
+        {
+            "dialogue": "You slide the plastic flap and remove the batteries.\nYou take the batteries.",
+            "event": ""
+        },
+        {
+            "dialogue": "The TV is off. Nothing happens.",
+            "event": ""
+        },
+        {
+            "dialogue": "The TV is off. Nothing happens.",
+            "event": ""
+        },
+        {
+            "dialogue": "The TV is off. Nothing happens.",
+            "event": ""
+        },
+        {
+            "dialogue": "The TV is off. Nothing happens.",
+            "event": ""
+        },
+        {
+            "dialogue": "You chuck the TV remote with all of your might. It hits the wall.\nThere is a cracking noise. The TV remote seems to have broken.\n???: Hey! What - WHO are you????????????\nYou woke up the man. He looks angry and slightly confused.",
+            "event": ""
+        },
+        {
+            "dialogue": "You decide to keep the remote somewhere else.",
+            "event": ""
+        }
+    ]
+}

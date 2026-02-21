@@ -1,0 +1,17 @@
+{
+    "dialogue": "Special options meant for debugging.\nWARNING: Could break the game.",
+    "interactions": [
+        "backup",
+        "reset"
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "Updated the backup file",
+            "event": "settings/backup.py"
+        },
+        {
+            "dialogue": "Reverted from original backup",
+            "event": "settings/reset.py"
+        }
+    ]
+}

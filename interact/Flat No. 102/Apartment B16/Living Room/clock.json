@@ -1,0 +1,27 @@
+{
+    "dialogue": "It's currently 6am.",
+    "interactions": [
+        "stare",
+        "change the time",
+        "COLLECT clock"
+    ],
+    "interactionsInteractStatus": [
+        0,
+        0,
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "You keep staring at the watch. Nothing happens.",
+            "event": ""
+        },
+        {
+            "dialogue": "You try to reach the clock.\n... It's too high up... You need to find a ladder or a chair to reach it.\n???: What are you doing?",
+            "event": ""
+        },
+        {
+            "dialogue": "... Why? (sigh)\nYou try to reach the clock.\n... It's too high up... We need to find a ladder or a chair to reach it.\n???: Huh? What are you doing?",
+            "event": ""
+        }
+    ]
+}

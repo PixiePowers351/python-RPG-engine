@@ -1,0 +1,27 @@
+{
+    "dialogue": "A medium sized, worn-out sofa.\nThere's a man sleeping on it. He keeps muttering stuff.",
+    "interactions": [
+        "sit",
+        "move",
+        "COLLECT sofa"
+    ],
+    "interactionsInteractStatus": [
+        0,
+        0,
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "Your legs are tired... You need to sit somewhere...\nYou plop yourself on the sofa.\n???: Hey! What - WHO are you????????????\nYou woke up the man. He looks angry and slightly confused.\nHe pushes you off the sofa. How rude.",
+            "event": "livingRoom/awake.py"
+        },
+        {
+            "dialogue": "... Why? (Sigh...)\nYou try to move the sofa. It doesn't budge.\nYour shenanigans woke up the man.\n???: Hey! What - WHO are you????????????\nThe man looks angry and slightly confused. As he should be, to a stranger trying to redecorate his home.",
+            "event": "livingRoom/awake.py"
+        },
+        {
+            "dialogue": "... Are you crazy??? That won't fit into your backpack!",
+            "event": ""
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{
+    "dialogue": "It's a small coffee table. There are stacks of undiscarded empty takeaway boxes on top of it.\nA TV remote is there among all this mess.",
+    "interactions": [
+        "COLLECT tv remote",
+        "COLLECT takeaway boxes",
+        "COLLECT table"
+    ],
+    "interactionsInteractStatus": [
+        0,
+        0,
+        0
+    ],
+    "interactionsTrigger": [
+        {
+            "dialogue": "You take the TV remote from among the mess.",
+            "event": "livingRoom/moveTVremote.py"
+        },
+        {
+            "dialogue": "You take the takeaway boxes.",
+            "event": "livingRoom/moveTakeaway.py"
+        },
+        {
+            "dialogue": "... Are you crazy??? That won't fit into your backpack!",
+            "event": ""
+        }
+    ]
+}

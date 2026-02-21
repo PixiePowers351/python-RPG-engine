@@ -1,0 +1,11 @@
+*bugs*
+
+*improvements*
+- need to work on how keeping objects work and where they can be kept
+#suppose could get list of all items and have default action with some exceptions?
+#have a python file event
+- index does not reset to 0 when going to interaction
+
+*story fixes*
+- need to update when man wakes up other interactions that would wake up person
+- also need to decide what is this man you randomly stumble on

@@ -1,0 +1,37 @@
+6/4/2024 - 7/4/2024
+- print menu
+- reverted to arrow key controls
+- added json files for objects
+- added reset function
+- added navigation
+- added loading of files
+- added inventory
+- added event handling
+- added dialouge events
+- added settings
+- added viewMode option
+
+20/4/2024
+- added developer options (backup and reset has been moved here: file code in gameData)
+- removed redundant manual reset code
+- backups can be made in program now
+- settings now stored in game data
+- inventory updates automatically
+- multiple backup files can be made
+- added comments to code for more readability
+- fully commented main code
+- added debug backup: creates backup file that can be reverted to within app
+
+21/4/2024
+- check if item viewed now works properly even if interactions have been removed
+
+25/4/2024
+- added comments to main.py functions in events
+- added comments to other event files other than ones where process was understandable 
+  from function names and function comments
+
+27/4/2024
+- added function to modify list variables
+
+.............................
+
